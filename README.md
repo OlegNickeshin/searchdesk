@@ -1,3 +1,21 @@
+# SearchDesk
+
+SearchDesk is a small **Flask and SQLite** app for experimenting with e-commerce search results. Change a rule, run a query and see how each product earned its position.
+
+For example, a store might want to keep a featured item at the top of a search for “running shoes” while prioritizing in-stock products below it. SearchDesk lets you test that policy without changing the application code.
+
+## How it works
+
+1. **Set up a catalog.** Give products a brand, category, color, size, price and stock status.
+2. **Choose a query rule.** Match a phrase exactly or trigger the rule when the query contains it.
+3. **Set priorities.** Pin selected products, boost attributes and optionally prioritize available inventory.
+4. **Inspect the ranking.** Pinned items come first. The remaining items are ordered by their combined scores, with an explanation alongside each result.
+
+The interface uses server-rendered Jinja templates and Bootstrap. The original Russian documentation follows below.
+
+---
+
+## О проекте
 
 SearchDesk — это небольшое веб-приложение на Flask и SQLite, демонстрирующее
 упрощённый подход к searchandising: управлению товарами, настройке правил
